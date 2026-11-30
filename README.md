@@ -40,7 +40,7 @@ Then open http://127.0.0.1:8992/
 
 **Forms.** `#schedule-form` and `#contact-form` are front-end only. In `script.js`, the submit handler prevents the default action and shows a sample confirmation. Nothing is sent. To wire a form later, replace that handler with a form service or backend.
 
-**Sample content.** Testimonials are labeled “Sample testimonial.” Hours, prices, coupon codes, and warranty terms are marked as samples. This demo does not invent a license number, certification badge, years in business, or staff names. Phone `(555) 555-0163`, email `hello@axlehouse.example.com`, and the Railspur Road address are placeholders.
+**Sample content.** Testimonials are labeled “Sample testimonial.” Hours, prices, coupon codes, and warranty terms are marked as samples. This demo does not invent a license number, certification badge, years in business, or staff names. Phone `(555) 555-0184`, email `hello@axlehouse.example.com`, and the Railspur Road address are placeholders.
 
 **Photographs.** Replace files in `images/` with real, approved shop photos (keep the same filenames, or update the `src` attributes). Keep images reasonably small; the current WebP files are resized for a fast static site. Originals can be stored in `images/src/` (gitignored).
 
@@ -51,7 +51,7 @@ Then open http://127.0.0.1:8992/
 - **Name:** Axlehouse Auto Service
 - **Location:** Railspur, Dunhurst (fictional)
 - **Address:** 216 Railspur Road, Dunhurst
-- **Phone:** (555) 555-0163
+- **Phone:** (555) 555-0184
 - **Email:** hello@axlehouse.example.com
 - **Palette:** graphite `#1C2127`, concrete `#EEF0F3`, ink `#16191D`, amber `#D3941A`, steel `#3D4A55`
 
