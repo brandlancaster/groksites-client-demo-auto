@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule service | Axlehouse Auto Service</title>
+  <meta name="description" content="Request a sample service appointment at Axlehouse Auto Service. The form asks for year, make, model, and the work you need. Nothing is sent. A Grok Sites demo.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://gs-demo-auto.pages.dev/schedule">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Axlehouse Auto Service">
+  <meta property="og:title" content="Schedule service | Axlehouse Auto Service">
+  <meta property="og:description" content="Request a sample service appointment at Axlehouse Auto Service. The form asks for year, make, model, and the work you need. Nothing is sent. A Grok Sites demo.">
+  <meta property="og:url" content="https://gs-demo-auto.pages.dev/schedule">
+  <meta property="og:image" content="https://gs-demo-auto.pages.dev/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Schedule service | Axlehouse Auto Service">
+  <meta name="twitter:description" content="Request a sample service appointment at Axlehouse Auto Service. The form asks for year, make, model, and the work you need. Nothing is sent. A Grok Sites demo.">
+  <meta name="twitter:image" content="https://gs-demo-auto.pages.dev/og-image.jpg">
+  <meta name="theme-color" content="#1c2127">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-banner"><span>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>.</span> <span>Axlehouse Auto Service is a fictional business.</span></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="4" fill="#1c2127"/>
+          <circle cx="16" cy="16" r="8.4" fill="none" stroke="#d3941a" stroke-width="1.8"/>
+          <circle cx="16" cy="16" r="2.15" fill="#d3941a"/>
+          <path d="M3.4 16h25.2" fill="none" stroke="#d7dce2" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text"><span class="logo-name">Axlehouse</span><span class="logo-sub">Auto Service</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="why.html">Why us</a>
+        <a href="specials.html">Specials</a>
+        <a href="contact.html">Visit</a>
+        <a href="schedule.html" class="btn-nav" aria-current="page">Schedule service</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="overline">Schedule service</p>
+        <h1>Request a drop-off or wait-in time.</h1>
+        <p class="lead">Tell us the vehicle and the concern. This form is a sample and does not send a request. On a live site it would go to the shop so someone could confirm a time.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap split">
+        <form class="form" id="schedule-form" action="#" method="post" novalidate>
+          <h2>Appointment request</h2>
+          <p class="muted">Required fields are marked with <span class="req">*</span>. Sample hours are Monday–Friday, 7:30 a.m.–5:30 p.m., and Saturday, 8:00 a.m.–1:00 p.m.</p>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="name">Name <span class="req">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="row-3">
+            <div class="field">
+              <label for="year">Year <span class="req">*</span></label>
+              <select id="year" name="year" required>
+                <option value="">Select</option>
+                <option value="2027">2027</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+                <option value="2019">2019</option>
+                <option value="2018">2018</option>
+                <option value="2017">2017</option>
+                <option value="2016">2016</option>
+                <option value="2015">2015</option>
+                <option value="2014">2014</option>
+                <option value="2013">2013</option>
+                <option value="2012">2012</option>
+                <option value="2011">2011</option>
+                <option value="2010">2010</option>
+                <option value="2009">2009</option>
+                <option value="2008">2008</option>
+                <option value="2007">2007</option>
+                <option value="2006">2006</option>
+                <option value="2005">2005</option>
+                <option value="2004">2004</option>
+                <option value="2003">2003</option>
+                <option value="2002">2002</option>
+                <option value="2001">2001</option>
+                <option value="2000">2000</option>
+                <option value="1999">1999</option>
+                <option value="1998">1998</option>
+                <option value="1997">1997</option>
+                <option value="1996">1996</option>
+                <option value="1995">1995</option>
+                <option value="older">Older than 1995</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="make">Make <span class="req">*</span></label>
+              <input id="make" name="make" type="text" list="makes" required placeholder="e.g. Honda">
+              <datalist id="makes">
+                <option value="Acura"></option>
+                <option value="Audi"></option>
+                <option value="BMW"></option>
+                <option value="Buick"></option>
+                <option value="Cadillac"></option>
+                <option value="Chevrolet"></option>
+                <option value="Chrysler"></option>
+                <option value="Dodge"></option>
+                <option value="Ford"></option>
+                <option value="GMC"></option>
+                <option value="Honda"></option>
+                <option value="Hyundai"></option>
+                <option value="Jeep"></option>
+                <option value="Kia"></option>
+                <option value="Lexus"></option>
+                <option value="Mazda"></option>
+                <option value="Nissan"></option>
+                <option value="Subaru"></option>
+                <option value="Toyota"></option>
+                <option value="Volkswagen"></option>
+                <option value="Volvo"></option>
+              </datalist>
+            </div>
+            <div class="field">
+              <label for="model">Model <span class="req">*</span></label>
+              <input id="model" name="model" type="text" required placeholder="e.g. Civic">
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="mileage">Mileage</label>
+              <input id="mileage" name="mileage" type="number" inputmode="numeric" min="0" step="1" placeholder="Optional">
+            </div>
+            <div class="field">
+              <label for="service">Service needed <span class="req">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">Select</option>
+                <option>Diagnostics</option>
+                <option>Brakes</option>
+                <option>Oil &amp; filter</option>
+                <option>Air conditioning</option>
+                <option>Engine</option>
+                <option>Inspection</option>
+                <option>Fleet service</option>
+                <option>Not sure / other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field">
+              <label for="date">Preferred date</label>
+              <input id="date" name="date" type="date">
+              <span class="hint">A live shop would confirm availability.</span>
+            </div>
+            <div class="field">
+              <label for="window">Preferred time</label>
+              <select id="window" name="window">
+                <option value="">Either</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">What’s going on?</label>
+            <textarea id="notes" name="notes" placeholder="A warning light, a noise, a smell, or maintenance that’s due."></textarea>
+          </div>
+
+          <button class="btn" type="submit">Send sample request</button>
+          <p id="form-msg" class="form-msg"></p>
+        </form>
+
+        <aside>
+          <img src="images/shop-exterior.webp" width="1280" height="720" alt="A modest brick-and-metal auto shop with two open bays and cars in the lot under an overcast sky.">
+          <div style="margin-top:1.2rem">
+            <h2>If you need to talk first</h2>
+            <p class="muted" style="margin-top:0.5rem">Call <a href="tel:+15555550163">(555) 555-0163</a> or write <a href="mailto:hello@axlehouse.example.com">hello@axlehouse.example.com</a>. Both are sample contacts for this fictional shop.</p>
+            <p class="muted" style="margin-top:0.7rem">Waiting space is limited. If you plan to wait, mention it in the notes so a live shop could plan for it.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="4" fill="#1c2127"/>
+          <circle cx="16" cy="16" r="8.4" fill="none" stroke="#d3941a" stroke-width="1.8"/>
+          <circle cx="16" cy="16" r="2.15" fill="#d3941a"/>
+          <path d="M3.4 16h25.2" fill="none" stroke="#d7dce2" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text"><span class="logo-name">Axlehouse</span><span class="logo-sub">Auto Service</span></span>
+      </a>
+          <p>Independent auto repair in the Railspur area of Dunhurst, a fictional town created for this demo. Diagnostics, brakes, oil, air conditioning, engine work, and inspections.</p>
+          <p>216 Railspur Road<br>Dunhurst (fictional)<br>
+          <a href="tel:+15555550163">(555) 555-0163</a><br>
+          <a href="mailto:hello@axlehouse.example.com">hello@axlehouse.example.com</a></p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="why.html">Why us &amp; warranty</a></li>
+            <li><a href="schedule.html">Schedule service</a></li>
+            <li><a href="specials.html">Fleet &amp; specials</a></li>
+            <li><a href="contact.html">Contact &amp; visit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sample hours</h2>
+          <p>Monday–Friday, 7:30 a.m.–5:30 p.m.<br>Saturday, 8:00 a.m.–1:00 p.m.<br>Sunday, closed</p>
+          <p>Hours are a sample for this demo. Call or write to confirm a live shop’s current hours.</p>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> Axlehouse Auto Service. Sample content only.</span>
+        <span>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Axlehouse Auto Service is a fictional business.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
